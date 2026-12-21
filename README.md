@@ -5,3 +5,4 @@ Small tools for studying board games. Each folder has its own instructions and t
 | Tool | Question |
 |---|---|
 | [Python](python) | How far must my checkers travel? |
+| [Rust](rust) | Which dice pairs match a distance? |

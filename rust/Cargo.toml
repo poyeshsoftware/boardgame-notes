@@ -1,0 +1,7 @@
+[package]
+name = "gammon-rolls"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Count ordered dice pairs that match a die or sum in backgammon exercises"
+repository = "https://github.com/poyeshsoftware/boardgame-notes"
