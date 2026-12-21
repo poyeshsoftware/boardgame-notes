@@ -10,3 +10,4 @@ Small tools for studying board games. Each folder has its own instructions and t
 | [PHP](https://github.com/poyeshsoftware/fen-rows) | How can I print a chess placement? |
 | [Ruby](ruby) | How many points does each player need? |
 | [Go](go) | What does a 5+3 chess clock mean? |
+| [Typst](typst) | How can I print pip-count questions with a separate key? |

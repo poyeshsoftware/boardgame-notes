@@ -1,0 +1,8 @@
+[package]
+name = "pip-sheet"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["poyeshsoftware"]
+license = "MIT"
+description = "Printable backgammon exercises with a separate answer key in English, German or French."
+repository = "https://github.com/poyeshsoftware/boardgame-notes"
