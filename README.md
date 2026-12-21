@@ -9,3 +9,4 @@ Small tools for studying board games. Each folder has its own instructions and t
 | [JavaScript](squares) | Where is the centre of a square on a flipped diagram? |
 | [PHP](https://github.com/poyeshsoftware/fen-rows) | How can I print a chess placement? |
 | [Ruby](ruby) | How many points does each player need? |
+| [Go](go) | What does a 5+3 chess clock mean? |
