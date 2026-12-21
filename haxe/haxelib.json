@@ -1,0 +1,1 @@
+{"name":"gammon-points","url":"https://github.com/poyeshsoftware/boardgame-notes/tree/main/haxe","license":"MIT","tags":["game","backgammon"],"description":"Map a normalized click to a backgammon point or the central bar.","version":"0.1.0","releasenote":"Initial point mapping and rotation support.","contributors":["poyeshsoftware"],"classPath":"src"}

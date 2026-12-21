@@ -13,3 +13,4 @@ Small tools for studying board games. Each folder has its own instructions and t
 | [Typst](typst) | How can I print pip-count questions with a separate key? |
 | [C#](dotnet) | Which half-move corresponds to Black’s 12th turn? |
 | [Haskell](haskell) | How far did two recorded moves travel? |
+| [Haxe](haxe) | Which point did a player click? |
