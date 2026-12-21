@@ -9,3 +9,4 @@ obj/
 *.gem
 *.pdf
 .DS_Store
+*.tgz
