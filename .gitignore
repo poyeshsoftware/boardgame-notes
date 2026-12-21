@@ -10,3 +10,4 @@ obj/
 *.pdf
 .DS_Store
 *.tgz
+dist-newstyle/
