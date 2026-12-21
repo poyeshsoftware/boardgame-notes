@@ -1,7 +1,10 @@
 [package]
 name = "gammon-rolls"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "MIT"
-description = "Count ordered dice pairs that match a die or sum in backgammon exercises"
+description = "Enumerate two-dice outcomes for one or more target distances. Count direct and sum-only matches without double counting overlapping rolls."
 repository = "https://github.com/poyeshsoftware/boardgame-notes"
+keywords = ["dice", "probability", "backgammon", "combinatorics"]
+categories = ["games", "mathematics"]
+homepage = "https://github.com/poyeshsoftware/boardgame-notes/tree/main/rust"
