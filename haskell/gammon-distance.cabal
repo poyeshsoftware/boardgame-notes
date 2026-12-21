@@ -1,0 +1,27 @@
+cabal-version: 2.4
+name: gammon-distance
+version: 0.1.0.0
+license: MIT
+license-file: LICENSE
+synopsis: Sum the distance of simple numeric backgammon moves
+description: Parse whitespace-separated numeric steps and optional hit markers.
+category: Game
+author: poyeshsoftware
+maintainer: poyeshsoftware
+build-type: Simple
+extra-source-files: README.md
+source-repository head
+  type: git
+  location: https://github.com/poyeshsoftware/boardgame-notes.git
+  subdir: haskell
+library
+  exposed-modules: GammonDistance
+  hs-source-dirs: src
+  build-depends: base >=4.12 && <5
+  default-language: Haskell2010
+test-suite examples
+  type: exitcode-stdio-1.0
+  main-is: Main.hs
+  hs-source-dirs: test
+  build-depends: base >=4.12 && <5, gammon-distance
+  default-language: Haskell2010
