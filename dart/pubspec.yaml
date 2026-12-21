@@ -1,0 +1,6 @@
+name: chess_result_pair
+description: Parse a standard PGN result into integer half-points for a chess standings table.
+version: 0.1.0
+repository: https://github.com/poyeshsoftware/boardgame-notes/tree/main/dart
+environment:
+  sdk: '>=3.0.0 <4.0.0'

@@ -14,3 +14,4 @@ Small tools for studying board games. Each folder has its own instructions and t
 | [C#](dotnet) | Which half-move corresponds to Black’s 12th turn? |
 | [Haskell](haskell) | How far did two recorded moves travel? |
 | [Haxe](haxe) | Which point did a player click? |
+| [Dart](dart) | How can I total chess scores in half-points? |
