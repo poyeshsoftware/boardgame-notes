@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>Boardgammon.ChessTurn</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>poyeshsoftware</Authors>
+    <Description>Convert standard chess fullmove numbers and side to move to zero-based ply indices.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/poyeshsoftware/boardgame-notes</RepositoryUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**/*.cs" />
+    <None Include="README.md" Pack="true" PackagePath="/"/>
+  </ItemGroup>
+</Project>

@@ -11,3 +11,4 @@ Small tools for studying board games. Each folder has its own instructions and t
 | [Ruby](ruby) | How many points does each player need? |
 | [Go](go) | What does a 5+3 chess clock mean? |
 | [Typst](typst) | How can I print pip-count questions with a separate key? |
+| [C#](dotnet) | Which half-move corresponds to Black’s 12th turn? |
