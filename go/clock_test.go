@@ -1,6 +1,7 @@
 package chessclock
 
 import (
+	"fmt"
 	"testing"
 	"time"
 )
@@ -20,4 +21,13 @@ func TestControls(t *testing.T) {
 			t.Fatal(x)
 		}
 	}
+}
+
+func ExampleParse() {
+	base, increment, err := Parse("5+3")
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(base, increment)
+	// Output: 5m0s 3s
 }
