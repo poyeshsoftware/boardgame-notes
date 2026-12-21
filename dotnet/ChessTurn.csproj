@@ -2,9 +2,14 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <PackageId>Boardgammon.ChessTurn</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <Authors>poyeshsoftware</Authors>
-    <Description>Convert standard chess fullmove numbers and side to move to zero-based ply indices.</Description>
+    <Description>Convert chess move numbers and colors to half-move indices, parse PGN move labels and format move-list annotations in .NET 8.</Description>
+    <Nullable>enable</Nullable>
+    <PackageTags>chess;pgn;notation;annotations</PackageTags>
+    <PackageProjectUrl>https://github.com/poyeshsoftware/boardgame-notes/tree/main/dotnet</PackageProjectUrl>
+    <PackageReleaseNotes>Add Label and TryParseLabel for PGN move-number indications.</PackageReleaseNotes>
+    <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/poyeshsoftware/boardgame-notes</RepositoryUrl>

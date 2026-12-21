@@ -1,5 +1,11 @@
 # ChessTurn for .NET 8
 
+Use ChessTurn when a move list shows fullmove numbers but your replay UI, annotations or position cache uses a zero-based index. The library handles the numbering without requiring a position engine or a PGN parser.
+
+```sh
+dotnet add package Boardgammon.ChessTurn --version 0.2.0
+```
+
 When annotating a [chess game](https://boardgammon.com/chess/), the position before Black's 12th move follows 23 half-moves from the initial position.
 
 ```csharp
@@ -9,6 +15,30 @@ var (number, black) = ChessTurn.FromPly(index);
 ```
 
 This is an absolute index. For a fragment starting midgame subtract the first position's index. Fullmove numbers range from 1 to Int32.MaxValue. Run `dotnet run --project tests` and `dotnet pack`.
+
+## Link a move label to a replay
+
+A viewer may show 12... for Black’s move at the beginning of a variation. Use the three periods to distinguish it from 12. for White.
+
+```csharp
+using Boardgammon;
+
+if (ChessTurn.TryParseLabel("12...", out long index))
+{
+    Console.WriteLine(index);                 // 23
+    Console.WriteLine(ChessTurn.Label(index + 1)); // 13.
+}
+```
+
+| Label | Side to move | Index |
+|---|---|---:|
+| 1. | White | 0 |
+| 1... | Black | 1 |
+| 12. | White | 22 |
+| 12... | Black | 23 |
+| 13. | White | 24 |
+
+The parser trims outer whitespace and accepts a positive decimal number followed by one or three ASCII periods. It rejects leading zeros, overflow, a Unicode ellipsis and strings that include the move itself. On failure it returns false and sets the index to zero. Check the boolean because zero is also a valid index.
 
 ## Index a game fragment
 
