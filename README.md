@@ -7,3 +7,5 @@ Small tools for studying board games. Each folder has its own instructions and t
 | [Python](python) | How far must my checkers travel? |
 | [Rust](rust) | Which dice pairs match a distance? |
 | [JavaScript](squares) | Where is the centre of a square on a flipped diagram? |
+| [PHP](https://github.com/poyeshsoftware/fen-rows) | How can I print a chess placement? |
+| [Ruby](ruby) | How many points does each player need? |
