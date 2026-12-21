@@ -1,0 +1,11 @@
+dist/
+build/
+target/
+__pycache__/
+*.egg-info/
+.dart_tool/
+bin/
+obj/
+*.gem
+*.pdf
+.DS_Store

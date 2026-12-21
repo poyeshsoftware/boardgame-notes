@@ -1,0 +1,7 @@
+# Board game notes
+
+Small tools for studying board games. Each folder has its own instructions and tests. Published by the team behind [Boardgammon](https://boardgammon.com/) and [Chess Moment](https://boardgammon.com/chess/).
+
+| Tool | Question |
+|---|---|
+| [Python](python) | How far must my checkers travel? |

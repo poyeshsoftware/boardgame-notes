@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gammon-pips"
+version = "0.1.0"
+description = "Count remaining backgammon pips from one side's 24 points and bar."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "poyeshsoftware"}]
+
+[project.urls]
+Homepage = "https://github.com/poyeshsoftware/boardgame-notes/tree/main/python"
+Repository = "https://github.com/poyeshsoftware/boardgame-notes"
+Issues = "https://github.com/poyeshsoftware/boardgame-notes/issues"
+
+[tool.setuptools]
+py-modules = ["gammon_pips"]
