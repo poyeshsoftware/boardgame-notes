@@ -1,3 +1,4 @@
+// @ts-self-types="./index.d.ts"
 /** Return the square centre in percentages from the board's upper left. */
 export function center(square, side = "white") {
   if (typeof square !== "string" || !/^[a-h][1-8]$/.test(square))
