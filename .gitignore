@@ -11,3 +11,4 @@ obj/
 .DS_Store
 *.tgz
 dist-newstyle/
+dart/pubspec.lock

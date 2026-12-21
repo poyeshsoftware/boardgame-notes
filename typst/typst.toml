@@ -1,8 +1,8 @@
 [package]
-name = "pip-sheet"
+name = "pipfolio"
 version = "0.1.0"
 entrypoint = "lib.typ"
 authors = ["poyeshsoftware"]
 license = "MIT"
-description = "Printable backgammon exercises with a separate answer key in English, German or French."
+description = "Print backgammon exercises with a separate answer key."
 repository = "https://github.com/poyeshsoftware/boardgame-notes"
