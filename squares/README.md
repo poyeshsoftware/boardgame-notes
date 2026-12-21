@@ -5,6 +5,8 @@ Position arrows, dots and annotations on a responsive chess diagram. Give `cente
 ## Install
 
 ```sh
+npm install chess-square-center
+# Alternatively, from JSR
 npx jsr add @poyeshsoftware/chess-square-center
 ```
 
@@ -12,8 +14,10 @@ The package is an ES module with TypeScript declarations. It has no runtime depe
 
 ## Mark a square
 
+For JSR installations, use `@poyeshsoftware/chess-square-center` as the import name.
+
 ```js
-import { center } from "@poyeshsoftware/chess-square-center";
+import { center } from "chess-square-center";
 
 const white = center("e4");          // { x: 56.25, y: 56.25 }
 const black = center("e4", "black"); // { x: 43.75, y: 43.75 }
